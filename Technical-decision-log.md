@@ -1,0 +1,1 @@
+Note: this is a sister page to the backend decision log at https://github.com/codebuddies/backend/wiki/Decision-log. 
